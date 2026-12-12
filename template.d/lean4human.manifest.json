@@ -1,0 +1,11 @@
+{
+  "schema": "trureturing-books.template-manifest.v1",
+  "template": "lean4human",
+  "version": "1.0.0",
+  "files": {
+    ".github/workflows/layer-lean4human-contract.yml": {
+      "sha256": "5217c9946c5677134e6bb5717f2b393a11d46d4b46d3cea4b4a9881c445d9b49",
+      "mode": "100644"
+    }
+  }
+}

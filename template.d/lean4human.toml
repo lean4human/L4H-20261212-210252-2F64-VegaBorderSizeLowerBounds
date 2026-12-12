@@ -1,0 +1,8 @@
+[template]
+name = "lean4human"
+repo = "the-omega-institute/lean4human-prover-template"
+version = "1.0.0"
+tag_prefix = "lean4human-"
+
+[managed]
+paths = [".github/workflows/layer-lean4human-contract.yml"]
