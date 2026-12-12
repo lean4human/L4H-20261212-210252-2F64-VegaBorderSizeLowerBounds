@@ -1,0 +1,21 @@
+# Lean4Human publication
+
+**Status: preparing**
+
+The portal freezes the statement below and registers the exact [Lean target](../../targets/proposition/Target.lean). The [Mathesis worksheet](../../PROPOSITION.md) describes source review and admission.
+
+## Title
+
+    Lower bounds on the three Vega borders
+
+## Original statement
+
+    For a Vega blow-up of index $i$ and minimum degree greater than a third of its order, every border has size at least $i-1$ times the combined center size.
+
+## Source or original work
+
+    César Bispo, Walner Mendonça and Guilherme Oliveira Mota, Sparse halves above one third, December 2026 preprint. Section 4, pages 5 and 6, Proposition 4.3.
+
+## Definitions and assumptions
+
+    A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected. A Vega graph has index at least two and may omit the indicated apex, the first red border vertex, both, or neither. In a blow-up every retained part is nonempty.
