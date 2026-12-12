@@ -9,5 +9,35 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F64-VegaBorderSizeLowerBounds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For a Vega blow-up of index $i$ and minimum degree greater than a third of its order, every border has size at least $i-1$ times the combined center size.",
+          "title": "Lower bounds on the three Vega borders",
+          "value": "The result supplies the lower bound used when the center classes are large."
+        },
+        "zh": {
+          "statement": "对最小度大于顶点数三分之一的 $i$ 阶 Vega 吹胀图，每个边界的大小至少是两个中心类大小之和的 $i-1$ 倍。",
+          "title": "Vega 图三个边界的大小下界",
+          "value": "使Vega 图三个边界的大小下界成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "César Bispo",
+          "Walner Mendonça",
+          "Guilherme Oliveira Mota"
+        ],
+        "locator": "Section 4, pages 5 and 6, Proposition 4.3",
+        "path": "README.md",
+        "prior_credit": "César Bispo Walner Mendonça Guilherme Oliveira Mota give the stated result or question.",
+        "revision": "72b74d4c7bc83bb728ee2636b334493063347dd0",
+        "sha256": "424a2a12fdfda5b39cddb89be04cf3da16feab7ef623e6b15dd924a90b23e071"
+      },
+      "state": "preparing",
+      "target_digest": "40bbd4fbf46f1f4f0dc8102734d8b78350edda820a652521d9e94de792b0b1a7"
+    }
+  }
 }
