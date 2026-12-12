@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At index two the factor is one. Removing red zero still leaves precisely the classes used in the lower count.",
+      "clause": "source-claim",
+      "conclusion": "Each individual border size is bounded from below by the same product.",
+      "definitions": "The multiplicative factor is the index minus one, applied to the sum of the two center class sizes.",
+      "dependencies": "The two triples of neighborhoods count a repeated red or green class. The blue inequality is supplied by Proposition four point two.",
+      "hypotheses": "The blow-up is exact and its degree condition is strict on every vertex.",
+      "nonvacuity": "The argument permits one deleted center with positive remaining center size, so the lower bound can be positive.",
+      "quantifiers": "The lower bound is uniform in every index of at least two and is required for each of the three colors.",
+      "scope_and_credit": "The source treats these as bounds in Proposition four point three, not as assumptions defining the Vega graph.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6e901bb69a81b2dbcc2fa8e0509806f2e9253ab9a3118cb6f6798e407b7c53c0",
+  "repository": "lean4human/L4H-20261212-210252-2F64-VegaBorderSizeLowerBounds",
+  "reviewer_operation": "site-review-K9UYrr8D-wKCgGqo99YOiDAQFnZA5zSEoR8KmMMtvxo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. Each individual border size is bounded from below by the same product. The source treats these as bounds in Proposition four point three, not as assumptions defining the Vega graph. The source location is Section 4, pages 5 and 6, Proposition 4.3. The blow-up is exact and its degree condition is strict on every vertex.",
+  "source_digest": "424a2a12fdfda5b39cddb89be04cf3da16feab7ef623e6b15dd924a90b23e071",
+  "target_id": "proposition"
+}
